@@ -1,0 +1,337 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{setspace}
+\usepackage[version=4]{mhchem}
+\usepackage{chemfig}
+\usepackage{tikz}
+\usepackage{geometry}
+\raggedright
+\geometry{
+ a4paper,
+ total={170mm,257mm},
+ left=20mm,
+ top=20mm,
+ }
+\usetikzlibrary{calc}
+
+\title{Science Bowl Lock In}
+\author{Aditya Kashyap}
+\date{February 2026}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\begin{spacing}{1.25}
+\section{Introduction}
+I have no clue if this will ever see the light of day, but if it does, hi
+\newline  
+As of writing this, I am preparing for the Chemistry Olympiad (also just flunked the Biology Olympiad but that's lowkey not important) and I am going to write down all of the notes I took for these. Shoutout Fremd 2025 science bowl team
+\newline
+\newline
+This will be organized in a semi-decent way, with two main sections, \newline \textbf{biology} and \textbf{chemistry}. (i'll have some notes for the other sections but those are not my strong points so not really). I hate writing so i'm going to end the useless part here. 
+\section{Biology}
+Genuinely the most fun science bowl topic \textcolor{red}{(coming from a bio main)}, but the most broad and complex. This is also probably the least math-heavy topic and most memorization-based topic of science bowl. Can be divided into 7 subtopics, \textbf{Biochemistry},  \textbf{Cell Biology}, \textbf{Genetics}, \textbf{Animal Anatomy and Physiology}, \textbf{Plant Anatomy and Physiology}, \textbf{Microbiology}, and \textbf{Ecology}.
+\newline
+\newline
+For resources, there is only one clear winner: \textbf{Campbell Biology}
+
+\newpage
+\section{Chemistry}
+This section will be organized based on the \textbf{OpenStax Chemistry 2e} textbook.
+These are the sections that the Chemistry section will be organized in:
+\newline
+\newline
+\textbf{- Essential Ideas of Chemistry}
+
+\small the basics of chemistry
+\newline
+\textbf{- Stoichiometry and Percent Composition}
+
+\small the method of calculating how much matter is needed or is in a given reaction 
+\newline
+\textbf{- Bonding and Periodic Trends}
+
+\small the characteristics of elements and how they interact with each other
+\newline
+\textbf{- Thermochemistry}
+
+\small the characteristics of energy (heat), in relation to chemistry concepts
+\newline
+\textbf{- States of Matter}
+
+\small gas laws, solid and liquid characteristics
+\newline
+\textbf{- Kinetics}
+
+\small how matter interacts with its surroundings
+\newline
+\textbf{- Acid-Base Equilibria}
+
+\small acids, bases, how they work together, and more misc equilibria
+\newline
+\textbf{- Electrochemistry}
+
+\small the characteristics of how electricity is produced from electrons
+\newline
+\textbf{- Transition Metals / Coordination Chemistry}
+
+\small the properties of the elements in the largest section of the period table
+\newline
+\textbf{- Nuclear Chemistry}
+
+\small decay, electron orbitals and more
+\newline
+\textbf{- Organic Chemistry*}
+\newline
+\small the properties of organic (carbon containing) compounds
+\newline
+\newline
+\small * this is a really complex and in-depth topic, and questions rarely come up, so this will only be covered surface level
+
+\subsection{Essential Ideas}
+add text here
+\subsection{Stoichiometry}
+add text here
+\subsection{Bonding and Periodic Trends}
+add text here
+\subsection{Thermochemistry}
+add text here
+\subsection{States of Matter}
+add text here
+\subsection{Kinetics}
+add text here
+\subsection{Acid-Base Equilibria}
+add text here
+\subsection{Electrochemistry}
+add text here
+
+
+
+\subsection{Transition Metals / Coordination Chemistry}
+Transition metals are  elements that have  partially filled \textit{d} orbitals. This includes the \textit{d}-block elements and the \textit{f}-block elements. Most transition properties occur due to partially filled \textit{d}-shells. Transition metals can hold a variable oxidation state and charge, allowing for interesting properties. Electron transitions with these elements can release visible light, leading to colored compounds.
+
+\subsubsection{Properties of Transition Elements:}
+\begin{itemize}
+    \item Hard, high melting-point solids
+    \item Good at conducting electricity and heat
+    \item Form \textbf{coordination compounds}
+    \item Lighter \textit{d}-block elements can form colorful, hydrated, stable ions
+    \begin{itemize}
+        \item Medium to heavy \textit{d}-block elements like Mo\textsuperscript{+3}, Ru\textsuperscript{+3}, Ir\textsuperscript{+2} ions are more unstable in water, react with oxygen in the air easily and form oxyanions.
+    \end{itemize}
+    \item \textbf{Platinum Group} metals, (Ru, Rh, Pd, Os, Ir, Pt), are considered noble metals, and cannot form oxyanions in water
+
+    
+
+\end{itemize}
+
+\subsubsection{Coordination Chemistry}
+
+Coordination chemistry is the study of compounds that contain a central metal atom or ion, surrounded by molecules or ions called ligands. Transition metyals form coordinate covalent bonds, in a Lewis acid-base reaction in which both of the electrons in the bond are contributed by a donor to an electron acceptor (Lewis acid). It is similar to an ionic bond. Ligands can be any atom, molecule or ion as long as they have electron pairs that can be donated to a central metal. 
+
+\begin{tikzpicture}[every node/.style={font=\small, inner sep=1pt}]
+  % center
+  \node (Co) at (0,0) {\(\mathrm{Co}\)};
+
+  % ligand positions (radius 1.6)
+  \foreach \i/\ang in {1/90,2/30,3/-30,4/-90,5/-150,6/150}{
+    \coordinate (L\i) at ({1.6*cos(\ang)},{1.6*sin(\ang)});
+    \node (H\i) at (L\i) {\chemfig{H_2O}};
+  }
+
+  % in-plane (solid) bonds (choose two roughly opposite)
+  \draw[line width=0.7pt] (Co) -- (H4); % bottom
+  \draw[line width=0.7pt] (Co) -- (H1); % top (in-plane look)
+
+  % dashed (behind) bonds
+  \draw[densely dashed,line width=0.7pt] (Co) -- (H6);
+  \draw[densely dashed,line width=0.7pt] (Co) -- (H2);
+
+  % solid (front) bonds
+  \draw[line width=0.7pt] (Co) -- (H3);
+  \draw[line width=0.7pt] (Co) -- (H5);
+
+  % simple left/right bracket and charge
+  \draw[line width=1pt] (-2.3,2.3) -- (-2.6,2.3) -- (-2.6,-2.3) -- (-2.3,-2.3);
+  \draw[line width=1pt] (2.3,2.3) -- (2.6,2.3) -- (2.6,-2.3) -- (2.3,-2.3);
+  \node[anchor=west] at (2.9,2.4) {\(^{2+}\)};
+\end{tikzpicture}    
+\newline
+\small an example of a coordinate covalent compound, Hexaaquacobalt(ii)  \(\text{[Co(H}_2\text{O)}_6]^{2+}\),
+\newline
+The \textbf{coordination number} is the number of donor atoms bonded to it. The coordintaion for the silver ion in \(\text{[Ag(NH}_3\text{)}_2]^{+}\) is two.
+\newline
+\newline
+\textbf{Structures of Complexes}
+\newline
+For transition metal complexes, the coordintaion number determinesd the geometry around the central metal ion. The most common sstructures of the complexes in coordination compounds are equare planar, tetrahedral and octaedral, corresponding to coordination numbers of 4, 4, and 6. 
+
+\subsection{Nuclear Chemistry}
+The study of reactions that change the nuclear structure (chemical reactions change the electronic (electron) structure, reactions change the structure of the protons and nucleus)
+\newline
+\subsubsection{Radioactive Decay}
+Unstable nuclei undergo radioactive decay to turn into a stable element. This occurs when the ratio of protons to neutrons is too skewed in either direction. 
+\newline
+\textbf{Types of radioactive decay:}
+\newline
+\newline
+\textbf{\(\alpha\) decay} is the emission of an \(\alpha\) particle, \({}^{4}_{2}\mathrm{He}\). This occurs when the nucleus is too heavy, and the \(\alpha\) particle is emitted to reduce the mass of the nucleus. This is the primary way isotopes larger than Pb decay.
+$$^{210}_{84}\mathrm{Po}\longrightarrow^{4}_{2}\mathrm{He} + ^{206}_{82}\textrm{Pb}$$
+\newline
+\textbf{\(\beta ^{-}\) decay} is the emission of a \(\beta\) particle, an electron. This is the conversion of a neutron into a proton and a \(\beta\) particle. Iodine-131 is an example of an isotope that undergoes \(\beta\) decay.
+$$^{131}_{53}\mathrm{I}\longrightarrow^{0}_{-1}\mathrm{e} + ^{131}_{54}\textrm{Xe}$$
+\newline
+This is observed when the nucleus has too many neutrons, and the \(\beta\) particle is emitted to increase the number of protons and decrease the number of neutrons.
+\newline
+\newline
+\textbf{\(\gamma\) decay} is the emission of a \(\gamma\) ray, a high energy photon. This occurs when the nucleus is in an excited state, and releases a photon to come back to ground state. This does not change the mass of the nucleus.   
+$$^{60}_{27}\mathrm{Co}\longrightarrow^{0}_{0}\gamma + ^{60}_{27}\textrm{Co}$$
+\newline
+\newline
+\textbf{${\beta}^{+}$ or Positron emission} is the emission of a positron, an antielectron (the antimatter version of an electron, so a positively charged electron). Additionally, a neutrino is also released. Positron emission occurs when there is too many protons.
+$$^{11}_{6}\mathrm{C}\longrightarrow^{0}_{+1}\mathrm{e} + \nu + ^{11}_{5}\textrm{B}$$
+\newline
+\newline
+\textbf{Electron capture} is the capture of an inner orbital electron by the nucleus, which combines with a proton to form a neutron and an electron neutrino. This occurs when there are too many protons.
+$$^{55}_{26}\mathrm{Fe} + ^{0}_{-1}\mathrm{e}\longrightarrow \nu + ^{55}_{25}\textrm{Mn}$$
+\newline
+\newline
+\subsubsection{Radiometric Dating}
+The process of determing the age of an object/organism by using the half lives of radioactive elements. 
+\newline\newline
+\textbf{Carbon-14} is used for dating objects that were paort of a living organism. This works for up to 30,000 years
+\newline\newline
+\textbf{Uranium-238} is used for longer events due to its longer half-life (4.5 billion years). Rocks with a high concentration of U-238 compared to Pb-206 (decay product) is considered older. 
+\subsubsection{Nuclear Fission}
+The splitting of a large radioactive nucleus into smaller more stable nuclei by hitting a neutron into a nucleus at high speed. This releases energy which is then harnessed for power and bombs. This can also lead to a chain reaction, which leads to more fission occrring. 
+\subsubsection{Nuclear Fusion}
+The combining of two smaller nuclei into a larger nucleus. This is is used by the sun to form helium and energy, and is also used to synthesize heavier elements such as flerovium.
+\newline\newline
+\newpage
+\subsection{Organic Chemistry}
+The study of carbon-containing compounds. Carbon having four valence electrons allows it to form chains and rings. 
+\subsubsection{Alkanes}
+Compounds that only contain carbon and hydrogen atoms. 
+\newline\newline
+\textbf{Alkanes} are hydrocarbons that only contain single bonds. Their formula is \(C_nH_{2n+2}\). They are nonpolar and have weak IMFs. The carbons are \(sp^3\) hybridized. Here is the expanded chain lewis structure of hexane, \(\mathrm{C}_6\mathrm{H}_{14}\):
+\newline\newline
+\chemfig{
+H-C(-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-
+C(-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-H
+}
+\newline\newline\newline\newline
+and the skeletal structure:
+\newline\newline\newline\newline
+\chemfig{-[:30]-[:-30]-[:30]-[:-30]-[:30]}
+\newline\newline
+All hydrogen atoms are not shown in the skeletal structure and the carbon atoms are the vertices.
+\newline\newline
+\textbf{Naming convention:} The name of the alkane is based on the number of carbon atoms. They all end with -ane and start with a prefix. The prefix for all alkanes with more than 4 carbons is their geometric prefix (hexane, octane). Alkanes with less than 4 have special prefixes (1: meth-, 2: eth-, 3: prop-, 4: but-). If there are side chains, the prefix of the side chain is added to the name of the main chain alkane along with the carbon it is attached to, (check both sides of the ring to make sure that the number is as small as possible and there is not a way of writing compound name such that the number indicating the carbon chain attachment can be smaller).
+\linebreak
+
+% Please add the following required packages to your document preamble:
+% \usepackage[table,xcdraw]{xcolor}
+% Beamer presentation requires \usepackage{colortbl} instead of \usepackage[table,xcdraw]{xcolor}
+\begin{table}[b]
+\centering
+\begin{tabular}{cc}
+\hline
+\rowcolor[HTML]{9B9B9B} 
+{\color[HTML]{000000} \# C} & {\color[HTML]{000000} Name}  \\ \hline
+\multicolumn{1}{|c|}{1}     & \multicolumn{1}{c|}{methane} \\ \hline
+\multicolumn{1}{|c|}{2}     & \multicolumn{1}{c|}{ethane}  \\ \hline
+\multicolumn{1}{|c|}{3}     & \multicolumn{1}{c|}{propane} \\ \hline
+\multicolumn{1}{|c|}{4}     & \multicolumn{1}{c|}{butane}  \\ \hline
+\multicolumn{1}{|c|}{5}     & \multicolumn{1}{c|}{pentane} \\ \hline
+\multicolumn{1}{|c|}{6}     & \multicolumn{1}{c|}{hexane}  \\ \hline
+\multicolumn{1}{|c|}{7}     & \multicolumn{1}{c|}{heptane} \\ \hline
+\multicolumn{1}{|c|}{8}     & \multicolumn{1}{c|}{octane}  \\ \hline
+\multicolumn{1}{|c|}{9}     & \multicolumn{1}{c|}{nonane}  \\ \hline
+\multicolumn{1}{|c|}{10}     & \multicolumn{1}{c|}{decane}  \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{center}
+\chemfig{
+  -[:30]-[:330](-[:270])-[:30]-[:330]-[:30]
+}
+\end{center}
+
+There are many ways of naming this compound, but the correct name would be \textbf{3-methylhexane}. Starting from the right side would give 4-ethylpentane (incorrect for having a larger number than necessary) or from the bottom would be 2-ethylpentane (not the largest carbon chain). 
+\linebreak\linebreak
+ If there is a halogen substituent attached to it, the name of the halogen, replacing the -ide/-ine with -o and adding the number of that type of halogen with the prefix (-di, -tri, -tetra), one doesn't need a prefix.
+\linebreak\linebreak
+\begin{center}
+\chemfig{-[:30](-[:60])-[:-30](-[:-90]Cl)-[:30](-[:90]Cl)-[:-30]-[:30]}    
+\linebreak\linebreak
+This would be \textbf{3,4-dichloro-2-methylhexane}
+\end{center}
+\subsubsection{Alkenes}
+These are similar to alkanes, but instead of having all single bonds (saturated), there is one or more carbon double bonds. The carbons are \(sp^2\) hybridized. They follow the chemical formula \(C_{n}H_{2n}\). Alkenes are more reactive than alkanes because the C=C \(\pi\) bond is much easier to disrupt than the single \(\sigma\) bond in an alkane.
+\newline\newline
+\begin {center}
+\chemfig{H-[:30]C(-[:-210]H)=C(-[:30]H)-[:-30]H}
+\newline\newline
+\end{center}
+The above is ethene (ethylene), \(C_2H_4\). Alkenes follow the same naming rules as alkanes, but with -ene instead of -ane. 
+\newline\newline
+\textbf{Isomers of Alkenes:} molecules of 2-butene and 1-butene are \textbf{structural isomers} as the arrangement of the atoms differ.  
+\newline\newline
+2-butene can form \textbf{geometric isomers} where the position of the C differs but the formula is the same. 
+\newline\newline
+\begin{center}
+\chemfig{H3C-[:30]C(-[:-210]H)=C(-[:30]H)-[:-30]CH3}
+\(\thickspace\thickspace\thickspace\thickspace\)
+\chemfig{H3C-[:30]C(-[:-210]H)=C(-[:30]CH3)-[:-30]H}
+\newline\newline
+The left is the \textit{cis}-isomer, \textbf{cis-2-butene}, and the right is the \textit{trans}-isomer, \textbf{trans-2-butene}. 
+\end{center}
+\subsubsection{Alkynes}
+Alkynes are very similar to alkenes, but they have carbon triple bonds instead of double bonds. They are \textit{sp}-hybridized. They are bound with one \(\sigma\) bond and two \(\pi\) bonds. The triple bonded carbon atoms have a linear molecular geometry. Alkynes are even more reactive than alkenes. 
+\newline\newline
+\begin{center}
+\chemfig{H-C~C-H}
+\newline\newline
+\end{center}
+Ethyne (acetylene), the simplest alkyne, and the most reactive hydrocarbon.
+\subsubsection{Cyclic Hydrocarbons}
+All of the previous hydrocarbon groups can form rings. While naming, these are given a cyclo- as a prefix. 
+\newline\newline
+\begin{center}
+\chemfig{*4(--=-)}
+\(\thickspace\thickspace\thickspace\thickspace\)
+\chemfig{*5(--~--)}
+\(\thickspace\thickspace\thickspace\thickspace\)
+\chemfig{*6(------)}
+\newline\newline
+\end{center}
+In order, these are: cyclobutene,  cyclopentyne, and cyclohexane.
+\subsubsection{Aromatic Hydrocarbons}
+This is a group or hydrocarbons which all have a ring structure. They all have delocalized \(\pi\) electrons, which differs them from other cyclic hydrocarbons such as cycloalkanes. Benzene, \(C_6H_6\), is the simplest of these hydrocarbons.
+\newline\newline
+\begin{center}
+\chemfig{**6(------)}
+\newline\newline
+\end{center}
+The hexagon of this benzene ring is the aromatic ring while the circle inside is to show the delocalization of six \(\pi\) electrons across all six carbon atoms. Bnezene's electrons are shared equally. 
+
+\subsection{Alcohols and Ethers}
+\subsubsection{Alcohols}
+Alcohols are compounds derived from a hydrocarbon in which a hydrogen atom is replaced with a hydroxyl (-OH) group. They do not act as bases. Alcohols are covalent, not ionic (bases are ionic).
+\newline\newline
+\begin{center}
+\chemfig{-[:30]-[:-30]OH}
+\newline\newline
+\end{center}
+This is ethanol, the alcohol used in alcoholic drinks.
+
+\textbf{Naming alcohols:} same as hydrocarbons but the last -e is replaced with -ol. (Ex: methanol, propenol, butynol)
+
+
+
+
+\end{spacing}
+\end{document}
+
