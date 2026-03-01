@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1772344048.94451 "c:/Users/parth/Programming/non programming stuff/sciencebowl/main.tex" "main.pdf" "main" 1772344050.55053 0
+["pdflatex"] 1772348668.62509 "c:/Users/parth/Programming/non programming stuff/sciencebowl/main.tex" "main.pdf" "main" 1772348670.32722 0
   "C:/Program Files/MiKTeX/fonts/tfm/jknappen/ec/tcrm0900.tfm" 993062508 1444 b1efc6b76338296f8076c1701e4660f3 ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -139,10 +139,10 @@
   "C:/Users/parth/AppData/Roaming/MiKTeX/tex/latex/geometry/geometry.sty" 1578053545 42759 9cf6c5257b1bc7af01a58859749dd37a ""
   "C:/Users/parth/AppData/Roaming/MiKTeX/tex/latex/mhchem/mhchem.sty" 1707592118 133877 abeecc93dabd0b08364240f40830f21b ""
   "C:/Users/parth/AppData/Roaming/MiKTeX/tex/latex/setspace/setspace.sty" 1670403145 22490 8cac309b79a4c53a4ffce4b1b07aead0 ""
-  "c:/Users/parth/Programming/non programming stuff/sciencebowl/main.tex" 1772344048 17374 b679dbcdfa9407a197261c1a00774d99 ""
-  "main.aux" 1772344050 3883 74fb6f1b3c9ca892d680a50903097b09 "pdflatex"
-  "main.tex" 1772344048 17374 b679dbcdfa9407a197261c1a00774d99 ""
-  "main.toc" 1772344050 1904 a55390ef10e0d9c98e6995626d438df8 "pdflatex"
+  "c:/Users/parth/Programming/non programming stuff/sciencebowl/main.tex" 1772348666 23446 64e62517a236a01830a8d1588feb44cd ""
+  "main.aux" 1772348670 5669 4e4680d7d12d2ab5f04ba218df4d9b24 "pdflatex"
+  "main.tex" 1772348666 23446 64e62517a236a01830a8d1588feb44cd ""
+  "main.toc" 1772348670 2931 b53eda27d110a1f2914e2133c95669fa "pdflatex"
   (generated)
   "main.aux"
   "main.log"

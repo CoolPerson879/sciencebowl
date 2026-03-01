@@ -1,27 +1,40 @@
-\contentsline {section}{\numberline {1}Introduction}{1}{}%
+\contentsline {section}{\numberline {1}Introduction}{2}{}%
 \contentsline {section}{\numberline {2}Biology}{2}{}%
 \contentsline {section}{\numberline {3}Chemistry}{3}{}%
 \contentsline {subsection}{\numberline {3.1}Essential Ideas}{3}{}%
-\contentsline {subsection}{\numberline {3.2}Stoichiometry}{3}{}%
-\contentsline {subsection}{\numberline {3.3}Bonding and Periodic Trends}{3}{}%
-\contentsline {subsection}{\numberline {3.4}Thermochemistry}{3}{}%
-\contentsline {subsection}{\numberline {3.5}States of Matter}{3}{}%
-\contentsline {subsection}{\numberline {3.6}Kinetics}{3}{}%
-\contentsline {subsection}{\numberline {3.7}Acid-Base Equilibria}{4}{}%
-\contentsline {subsection}{\numberline {3.8}Electrochemistry}{4}{}%
-\contentsline {subsection}{\numberline {3.9}Transition Metals / Coordination Chemistry}{4}{}%
-\contentsline {subsubsection}{\numberline {3.9.1}Properties of Transition Elements:}{4}{}%
-\contentsline {subsubsection}{\numberline {3.9.2}Coordination Chemistry}{4}{}%
-\contentsline {subsection}{\numberline {3.10}Nuclear Chemistry}{5}{}%
-\contentsline {subsubsection}{\numberline {3.10.1}Radioactive Decay}{5}{}%
-\contentsline {subsubsection}{\numberline {3.10.2}Radiometric Dating}{5}{}%
-\contentsline {subsubsection}{\numberline {3.10.3}Nuclear Fission}{6}{}%
-\contentsline {subsubsection}{\numberline {3.10.4}Nuclear Fusion}{6}{}%
-\contentsline {subsection}{\numberline {3.11}Organic Chemistry}{7}{}%
-\contentsline {subsubsection}{\numberline {3.11.1}Alkanes}{7}{}%
-\contentsline {subsubsection}{\numberline {3.11.2}Alkenes}{8}{}%
-\contentsline {subsubsection}{\numberline {3.11.3}Alkynes}{8}{}%
-\contentsline {subsubsection}{\numberline {3.11.4}Cyclic Hydrocarbons}{8}{}%
-\contentsline {subsubsection}{\numberline {3.11.5}Aromatic Hydrocarbons}{9}{}%
-\contentsline {subsection}{\numberline {3.12}Alcohols and Ethers}{9}{}%
-\contentsline {subsubsection}{\numberline {3.12.1}Alcohols}{9}{}%
+\contentsline {subsubsection}{\numberline {3.1.1}Phases and Classification of Matter}{3}{}%
+\contentsline {subsubsection}{\numberline {3.1.2}Classifying Matter}{3}{}%
+\contentsline {subsubsection}{\numberline {3.1.3}Atoms and Molecules}{4}{}%
+\contentsline {subsubsection}{\numberline {3.1.4}Physical and Chemical Properties}{4}{}%
+\contentsline {subsubsection}{\numberline {3.1.5}SI units}{4}{}%
+\contentsline {subsubsection}{\numberline {3.1.6}Derived SI Units}{4}{}%
+\contentsline {subsection}{\numberline {3.2}Stoichiometry}{5}{}%
+\contentsline {subsection}{\numberline {3.3}Bonding and Periodic Trends}{5}{}%
+\contentsline {subsection}{\numberline {3.4}Thermochemistry}{5}{}%
+\contentsline {subsection}{\numberline {3.5}States of Matter}{5}{}%
+\contentsline {subsection}{\numberline {3.6}Kinetics}{5}{}%
+\contentsline {subsection}{\numberline {3.7}Acid-Base Equilibria}{5}{}%
+\contentsline {subsection}{\numberline {3.8}Electrochemistry}{5}{}%
+\contentsline {subsection}{\numberline {3.9}Transition Metals / Coordination Chemistry}{5}{}%
+\contentsline {subsubsection}{\numberline {3.9.1}Properties of Transition Elements:}{5}{}%
+\contentsline {subsubsection}{\numberline {3.9.2}Coordination Chemistry}{5}{}%
+\contentsline {subsection}{\numberline {3.10}Nuclear Chemistry}{6}{}%
+\contentsline {subsubsection}{\numberline {3.10.1}Radioactive Decay}{6}{}%
+\contentsline {subsubsection}{\numberline {3.10.2}Radiometric Dating}{7}{}%
+\contentsline {subsubsection}{\numberline {3.10.3}Nuclear Fission}{7}{}%
+\contentsline {subsubsection}{\numberline {3.10.4}Nuclear Fusion}{7}{}%
+\contentsline {subsection}{\numberline {3.11}Organic Chemistry}{8}{}%
+\contentsline {subsubsection}{\numberline {3.11.1}Alkanes}{8}{}%
+\contentsline {subsubsection}{\numberline {3.11.2}Alkenes}{9}{}%
+\contentsline {subsubsection}{\numberline {3.11.3}Alkynes}{9}{}%
+\contentsline {subsubsection}{\numberline {3.11.4}Cyclic Hydrocarbons}{9}{}%
+\contentsline {subsubsection}{\numberline {3.11.5}Aromatic Hydrocarbons}{10}{}%
+\contentsline {subsubsection}{\numberline {3.11.6}Alcohols and Ethers}{10}{}%
+\contentsline {subsubsection}{\numberline {3.11.7}Alcohols}{10}{}%
+\contentsline {subsubsection}{\numberline {3.11.8}Ethers}{10}{}%
+\contentsline {subsubsection}{\numberline {3.11.9}Aldehydes, Ketones, Carboxylic Acids, and Esters}{11}{}%
+\contentsline {subsubsection}{\numberline {3.11.10}Aldehydes and Ketones}{11}{}%
+\contentsline {subsubsection}{\numberline {3.11.11}Carboxylic Acids and Esters}{11}{}%
+\contentsline {subsubsection}{\numberline {3.11.12}Amines and Amides}{12}{}%
+\contentsline {subsubsection}{\numberline {3.11.13}Amines}{12}{}%
+\contentsline {subsubsection}{\numberline {3.11.14}Amides}{12}{}%
